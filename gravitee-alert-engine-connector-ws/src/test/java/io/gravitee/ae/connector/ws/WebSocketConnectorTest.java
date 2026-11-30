@@ -135,6 +135,26 @@ class WebSocketConnectorTest {
         Field field = closeFuture.getClass().getDeclaredField("children");
         field.setAccessible(true);
         Map<?, ?> children = (Map<?, ?>) field.get(closeFuture);
-        return children == null ? 0 : children.keySet().stream().filter(WebSocketClient.class::isInstance).count();
+        return children == null
+            ? 0
+            : children
+                .keySet()
+                .stream()
+                .map(WebSocketConnectorTest::unwrapCloseableResource)
+                .filter(WebSocketClient.class::isInstance)
+                .count();
+    }
+
+    /**
+     * Since Vert.x 5.2, each client is registered behind a hook implementing {@code io.vertx.core.internal.CloseableResource}.
+     * The interface does not exist in Vert.x 5.0, hence the reflection.
+     */
+    private static Object unwrapCloseableResource(Object child) {
+        try {
+            Class<?> closeableResource = Class.forName("io.vertx.core.internal.CloseableResource");
+            return closeableResource.isInstance(child) ? closeableResource.getMethod("get").invoke(child) : child;
+        } catch (ReflectiveOperationException e) {
+            return child;
+        }
     }
 }
