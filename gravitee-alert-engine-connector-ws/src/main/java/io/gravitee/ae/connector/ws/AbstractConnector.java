@@ -25,7 +25,6 @@ import io.vertx.core.MultiMap;
 import io.vertx.core.Vertx;
 import io.vertx.core.http.HttpClient;
 import io.vertx.core.http.WebSocketClient;
-import io.vertx.core.http.impl.headers.HeadersMultiMap;
 import java.nio.charset.StandardCharsets;
 import java.util.Base64;
 import java.util.Map;
@@ -98,7 +97,7 @@ public abstract class AbstractConnector<T> extends AbstractLifecycleComponent<T>
     }
 
     protected MultiMap getDefaultHeaders(Engine engine) {
-        MultiMap headers = HeadersMultiMap.httpHeaders();
+        MultiMap headers = io.vertx.core.http.HttpHeaders.headers();
 
         // Read configuration to authenticate calls to Elasticsearch (basic authentication only)
         if (engine.getSecurity().getUsername() != null) {
