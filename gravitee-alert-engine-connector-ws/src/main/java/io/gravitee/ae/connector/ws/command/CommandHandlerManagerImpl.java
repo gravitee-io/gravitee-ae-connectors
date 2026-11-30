@@ -18,10 +18,10 @@ package io.gravitee.ae.connector.ws.command;
 import io.gravitee.ae.connector.api.command.Command;
 import io.gravitee.ae.connector.api.command.Handler;
 import io.gravitee.node.logging.NodeLoggerFactory;
+import jakarta.annotation.PostConstruct;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import javax.annotation.PostConstruct;
 import org.slf4j.Logger;
 import org.springframework.beans.factory.annotation.Autowired;
 
