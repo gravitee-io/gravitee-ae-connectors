@@ -1,3 +1,11 @@
+## [3.0.2](https://github.com/gravitee-io/gravitee-ae-connectors/compare/3.0.1...3.0.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* **connector-ws:** use HttpHeaders.headers() instead of HeadersMultiMap removed in Vert.x 5.2 ([c80cbca](https://github.com/gravitee-io/gravitee-ae-connectors/commit/c80cbcad281bfea2cdfd221535448e949d7c4ba3))
+* **connector-ws:** use jakarta.annotation.PostConstruct, ignored as javax by Spring 7 ([ca7651c](https://github.com/gravitee-io/gravitee-ae-connectors/commit/ca7651c9f12788b947b907287e7897219e4aa7b8))
+
 ## [3.0.1](https://github.com/gravitee-io/gravitee-ae-connectors/compare/3.0.0...3.0.1) (2026-10-21)
 
 
