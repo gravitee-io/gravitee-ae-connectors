@@ -40,7 +40,7 @@
     </modules>
 
     <properties>
-        <gravitee-bom.version>8.3.62</gravitee-bom.version>
+        <gravitee-bom.version>8.3.70</gravitee-bom.version>
         <gravitee-node.version>8.0.7</gravitee-node.version>
         <gravitee-plugin.version>4.7.0</gravitee-plugin.version>
         <gravitee-alert-api.version>2.1.18</gravitee-alert-api.version>
