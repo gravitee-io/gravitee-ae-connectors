@@ -1,3 +1,10 @@
+## [3.0.3](https://github.com/gravitee-io/gravitee-ae-connectors/compare/3.0.2...3.0.3) (2026-12-01)
+
+
+### Bug Fixes
+
+* **deps:** align jakarta.annotation-api on 3.0.0, as in APIM ([07b5f31](https://github.com/gravitee-io/gravitee-ae-connectors/commit/07b5f31620e5313ccdde932e6ac185a5a4c9662b))
+
 ## [3.0.2](https://github.com/gravitee-io/gravitee-ae-connectors/compare/3.0.1...3.0.2) (2026-12-01)
 
 
